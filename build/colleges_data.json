@@ -1,0 +1,1537 @@
+[
+{
+"name": "Lovely Professional University - [LPU]",
+"abbr": "LPU",
+"logo": "lovely-professional-university.png"
+},
+{
+"name": "Kalinga Institute of Industrial Technology - [KIIT]",
+"abbr": "KIIT",
+"logo": "kalinga-institute-of-industrial-technology.png"
+},
+{
+"name": "Chandigarh University - [CU] Mohali",
+"abbr": "CU",
+"logo": "chandigarh-university-mohali.png"
+},
+{
+"name": "Chandigarh University - [CU] Unnao",
+"abbr": "CU",
+"logo": "chandigarh-university-unnao.png"
+},
+{
+"name": "Alliance University",
+"abbr": "A",
+"logo": "alliance-university.png"
+},
+{
+"name": "Lal Bahadur Shastri Institute of Management - [LBSIM]",
+"abbr": "LBSIM",
+"logo": "lal-bahadur-shastri-institute-of-management.png"
+},
+{
+"name": "Ramachandran International Institute Of Management - [RIIOM]",
+"abbr": "RIIOM",
+"logo": "ramachandran-international-institute-of-management.png"
+},
+{
+"name": "Bennett University",
+"abbr": "B",
+"logo": "bennett-university.png"
+},
+{
+"name": "I Business Institute - [IBI]",
+"abbr": "IBI",
+"logo": "i-business-institute.png"
+},
+{
+"name": "Dayananda Sagar Business School - [DSBS]",
+"abbr": "DSBS",
+"logo": "dayananda-sagar-business-school.png"
+},
+{
+"name": "Ganpat University - [GUNI] Gujarat",
+"abbr": "GUNI",
+"logo": "ganpat-university-gujarat.png"
+},
+{
+"name": "Chandigarh Group of Colleges - [CGC] Jhanjeri",
+"abbr": "CGC",
+"logo": "chandigarh-group-of-colleges-jhanjeri.png"
+},
+{
+"name": "Jaipuria Institute Of Management - [JIOM]",
+"abbr": "JIOM",
+"logo": "jaipuria-institute-of-management.png"
+},
+{
+"name": "IIBS",
+"abbr": "I",
+"logo": null
+},
+{
+"name": "BML Munjal University - [BMU]",
+"abbr": "BMU",
+"logo": "bml-munjal-university.png"
+},
+{
+"name": "GNIOT Group of Institutions - [GNIOT]",
+"abbr": "GNIOT",
+"logo": "gniot-group-of-institutions.png"
+},
+{
+"name": "IILM University",
+"abbr": "I",
+"logo": "iilm-university.png"
+},
+{
+"name": "Amity University Mumbai",
+"abbr": "AM",
+"logo": "amity-university-mumbai.png"
+},
+{
+"name": "LM Thapar School of Management - [LMTSM]",
+"abbr": "LMTSM",
+"logo": "lm-thapar-school-of-management.png"
+},
+{
+"name": "KR Mangalam University",
+"abbr": "KM",
+"logo": "kr-mangalam-university.png"
+},
+{
+"name": "DIT University - [DIT]",
+"abbr": "DIT",
+"logo": "dit-university.png"
+},
+{
+"name": "NMIMS",
+"abbr": "N",
+"logo": "nmims.png"
+},
+{
+"name": "Sanskriti University - [SU]",
+"abbr": "SU",
+"logo": "sanskriti-university.png"
+},
+{
+"name": "IIMT Group of Colleges",
+"abbr": "I",
+"logo": "iimt-group-of-colleges.png"
+},
+{
+"name": "ITS College of Professional Studies",
+"abbr": "I",
+"logo": "its-college-of-professional-studies.png"
+},
+{
+"name": "Dr. D. Y. Patil B School - [DDYPBS]",
+"abbr": "DDYPB",
+"logo": null
+},
+{
+"name": "Amity University Gurgaon",
+"abbr": "AG",
+"logo": "amity-university-gurgaon.png"
+},
+{
+"name": "Quantum University",
+"abbr": "Q",
+"logo": "quantum-university.png"
+},
+{
+"name": "GL Bajaj Institute of Management and Research - [GLBIMR]",
+"abbr": "GLBIM",
+"logo": "gl-bajaj-institute-of-management-and-research.png"
+},
+{
+"name": "Invertis University",
+"abbr": "I",
+"logo": "invertis-university.png"
+},
+{
+"name": "Sharda University",
+"abbr": "S",
+"logo": "sharda-university.png"
+},
+{
+"name": "Adani Institute Of Digital Technology Management - [AIODTM]",
+"abbr": "AIODT",
+"logo": "adani-institute-of-digital-technology-management.png"
+},
+{
+"name": "Masters' Union School of Business",
+"abbr": "MU",
+"logo": null
+},
+{
+"name": "Pandit Deendayal Petroleum University - [PDPU]",
+"abbr": "PDPU",
+"logo": null
+},
+{
+"name": "International Institute of Health Management Research - [IIHMR]",
+"abbr": "IIHMR",
+"logo": "international-institute-of-health-management-research.png"
+},
+{
+"name": "G D Goenka University - [GDGU]",
+"abbr": "GDGU",
+"logo": "g-d-goenka-university.png"
+},
+{
+"name": "Uttaranchal University",
+"abbr": "U",
+"logo": null
+},
+{
+"name": "Asia Pacific Institute of Management - [AIM]",
+"abbr": "AIM",
+"logo": "asia-pacific-institute-of-management.png"
+},
+{
+"name": "Renaissance University - [RU]",
+"abbr": "RU",
+"logo": "renaissance-university.png"
+},
+{
+"name": "Universal AI University",
+"abbr": "UA",
+"logo": "universal-ai-university.png"
+},
+{
+"name": "Vishwa Vishwani Institute Of Systems & Management - [VVIOSM]",
+"abbr": "VVIOS",
+"logo": "vishwa-vishwani-institute-of-systems-and-management.png"
+},
+{
+"name": "Indus University",
+"abbr": "I",
+"logo": "indus-university.png"
+},
+{
+"name": "Medi-Caps University",
+"abbr": "MC",
+"logo": "medi-caps-university.png"
+},
+{
+"name": "Mangalmay Institute of Management and Technology - [MIMT]",
+"abbr": "MIMT",
+"logo": "mangalmay-institute-of-management-and-technology.png"
+},
+{
+"name": "Silver Oak Institute Of Business Management - [SOIOBM]",
+"abbr": "SOIOB",
+"logo": "silver-oak-institute-of-business-management.png"
+},
+{
+"name": "St. Kabir Institute Of Professional Studies - [SKIOPS]",
+"abbr": "SKIOP",
+"logo": "st-kabir-institute-of-professional-studies.png"
+},
+{
+"name": "SKIPS University",
+"abbr": "S",
+"logo": null
+},
+{
+"name": "GN Group of Institutes",
+"abbr": "G",
+"logo": "gn-group-of-institutes.png"
+},
+{
+"name": "Swarrnim Startup & Innovation University - [SSIU]",
+"abbr": "SSIU",
+"logo": null
+},
+{
+"name": "Fuel Business School - [FBS]",
+"abbr": "FBS",
+"logo": "fuel-business-school.png"
+},
+{
+"name": "VGU",
+"abbr": "V",
+"logo": "vgu.png"
+},
+{
+"name": "Dr. D. Y. Patil Pratishthans D Y Patil Pgdm Institute Akurdi Pune",
+"abbr": "DPPP",
+"logo": null
+},
+{
+"name": "Geeta University",
+"abbr": "G",
+"logo": "geeta-university.png"
+},
+{
+"name": "Sri Sri University - [SSU]",
+"abbr": "SSU",
+"logo": "sri-sri-university.png"
+},
+{
+"name": "Global Business School and Research Centre - [GBSRC]",
+"abbr": "GBSRC",
+"logo": null
+},
+{
+"name": "Bandhan School Of Business - [BSOB]",
+"abbr": "BSOB",
+"logo": "bandhan-school-of-business.png"
+},
+{
+"name": "Vignana Jyothi Institute Of Management - [VJIOM]",
+"abbr": "VJIOM",
+"logo": null
+},
+{
+"name": "Siva Sivani Institute Of Management - [SSIOM]",
+"abbr": "SSIOM",
+"logo": null
+},
+{
+"name": "Institute of Advance Education & Research - [IAER]",
+"abbr": "IAER",
+"logo": "institute-of-advance-education-and-research.png"
+},
+{
+"name": "JK Business School",
+"abbr": "J",
+"logo": "jk-business-school.png"
+},
+{
+"name": "Future University",
+"abbr": "F",
+"logo": "future-university.png"
+},
+{
+"name": "MIT Art, Design and Technology University - [MITADT]",
+"abbr": "MITAD",
+"logo": "mit-art-design-and-technology-university.png"
+},
+{
+"name": "SRM University Delhi NCR",
+"abbr": "SDN",
+"logo": "srm-university-delhi-ncr.png"
+},
+{
+"name": "IFIM College",
+"abbr": "I",
+"logo": "ifim-college.png"
+},
+{
+"name": "Asm's Institute Of Business Management & Research Pgdm Pune - [PGDM]",
+"abbr": "PGDM",
+"logo": null
+},
+{
+"name": "Dev Bhoomi Uttarakhand University - [DBUU]",
+"abbr": "DBUU",
+"logo": "dev-bhoomi-uttarakhand-university.png"
+},
+{
+"name": "RR Group of Institutions",
+"abbr": "R",
+"logo": "rr-group-of-institutions.png"
+},
+{
+"name": "Shoolini University",
+"abbr": "S",
+"logo": "shoolini-university.png"
+},
+{
+"name": "Jaipur National University - [JNU]",
+"abbr": "JNU",
+"logo": "jaipur-national-university.png"
+},
+{
+"name": "Vasireddy Venkatadri Institute of Technology University",
+"abbr": "VV",
+"logo": "vasireddy-venkatadri-institute-of-technology-university.png"
+},
+{
+"name": "Jagran Lakecity University - [JLU]",
+"abbr": "JLU",
+"logo": "jagran-lakecity-university.png"
+},
+{
+"name": "Shivalik College of Engineering - [SCE]",
+"abbr": "SCE",
+"logo": "shivalik-college-of-engineering.png"
+},
+{
+"name": "Niet Business School Greater Noida - [NBSGN]",
+"abbr": "NBSGN",
+"logo": "niet-business-school-greater-noida.png"
+},
+{
+"name": "Accurate Institute Of Management & Technology - [AIOMT]",
+"abbr": "AIOMT",
+"logo": "accurate-institute-of-management-and-technology.png"
+},
+{
+"name": "GIBS B School",
+"abbr": "G",
+"logo": "gibs-b-school.png"
+},
+{
+"name": "Rcm Global B School - [RGBS]",
+"abbr": "RGBS",
+"logo": "rcm-global-b-school.png"
+},
+{
+"name": "School Of Innovation And Management - [SOIAM]",
+"abbr": "SOIAM",
+"logo": null
+},
+{
+"name": "Deccan Education Society's Institute Of Management Development And Research - [DESSIOMDAR]",
+"abbr": "DESSI",
+"logo": "deccan-education-society-s-institute-of-management-developme.png"
+},
+{
+"name": "AP Goyal Shimla University",
+"abbr": "AGS",
+"logo": "ap-goyal-shimla-university.png"
+},
+{
+"name": "Nitte Education Trust School Of Management - [NETSOM]",
+"abbr": "NETSO",
+"logo": "nitte-education-trust-school-of-management.png"
+},
+{
+"name": "Indira School of Business Studies - [ISBS MBA]",
+"abbr": "ISBSM",
+"logo": "indira-school-of-business-studies.png"
+},
+{
+"name": "SAGE University Bhopal",
+"abbr": "SB",
+"logo": "sage-university-bhopal.png"
+},
+{
+"name": "Sushant University",
+"abbr": "S",
+"logo": "sushant-university.png"
+},
+{
+"name": "Birla Global University - [BGU]",
+"abbr": "BGU",
+"logo": "birla-global-university.png"
+},
+{
+"name": "IITM",
+"abbr": "I",
+"logo": "iitm.png"
+},
+{
+"name": "Rayat Bahra University",
+"abbr": "RB",
+"logo": null
+},
+{
+"name": "St. Mary's Rehabilitation University",
+"abbr": "SMR",
+"logo": "st-mary-s-rehabilitation-university.png"
+},
+{
+"name": "Chhatrapati Shivaji Maharaj University - [CSMU]",
+"abbr": "CSMU",
+"logo": "chhatrapati-shivaji-maharaj-university.png"
+},
+{
+"name": "JIMS Engineering Management Technical Campus - [JEMTEC]",
+"abbr": "JEMTE",
+"logo": "jims-engineering-management-technical-campus.png"
+},
+{
+"name": "IEC Group of Institutions",
+"abbr": "I",
+"logo": "iec-group-of-institutions.png"
+},
+{
+"name": "SAGE University Indore",
+"abbr": "SI",
+"logo": "sage-university-indore.png"
+},
+{
+"name": "Rai Technology University - [RTU]",
+"abbr": "RTU",
+"logo": "rai-technology-university.png"
+},
+{
+"name": "Rai University - [RU]",
+"abbr": "RU",
+"logo": "rai-university.png"
+},
+{
+"name": "Valia School Of Management",
+"abbr": "V",
+"logo": "valia-school-of-management.png"
+},
+{
+"name": "University of Petroleum and Energy Studies - [UPES]",
+"abbr": "UPES",
+"logo": "university-of-petroleum-and-energy-studies.png"
+},
+{
+"name": "Delhi School of Business - VIPS Technical Campus",
+"abbr": "DVT",
+"logo": "delhi-school-of-business-vips-technical-campus.png"
+},
+{
+"name": "Mit School Of Distance Education - [MSODE]",
+"abbr": "MSODE",
+"logo": null
+},
+{
+"name": "Management Education And Research Institute - [MEARI]",
+"abbr": "MEARI",
+"logo": null
+},
+{
+"name": "Dr. Mar Theophilus Institute Of Management Studies - [DMTIOMS]",
+"abbr": "DMTIO",
+"logo": "dr-mar-theophilus-institute-of-management-studies.png"
+},
+{
+"name": "Isbr Business School - [IBS]",
+"abbr": "IBS",
+"logo": "isbr-business-school.png"
+},
+{
+"name": "International School Of Business & Media Kolkata - [ISOBMK]",
+"abbr": "ISOBM",
+"logo": null
+},
+{
+"name": "Indus Business Academy - [IBA]",
+"abbr": "IBA",
+"logo": null
+},
+{
+"name": "Fortune Institute of International Business - [FIIB]",
+"abbr": "FIIB",
+"logo": null
+},
+{
+"name": "ICFAI Foundation for Higher Education - [IFHE]",
+"abbr": "IFHE",
+"logo": null
+},
+{
+"name": "JB Institute of Technology - [JBIT]",
+"abbr": "JBIT",
+"logo": "jb-institute-of-technology.png"
+},
+{
+"name": "I.T.S School Of Management - [ITSSOM]",
+"abbr": "ITSSO",
+"logo": null
+},
+{
+"name": "International Management And Analytics School Kolkata - [IMAASK]",
+"abbr": "IMAAS",
+"logo": null
+},
+{
+"name": "Tribhuvan Sahkari University",
+"abbr": "TS",
+"logo": null
+},
+{
+"name": "IQ City United World School of Business",
+"abbr": "ICUW",
+"logo": null
+},
+{
+"name": "Tecnia Institute Of Advanced Studies Cdl - [TIOASC]",
+"abbr": "TIOAS",
+"logo": null
+},
+{
+"name": "Institute For Future Education, Entrepreneurship And Leadership - [IFFEEAL]",
+"abbr": "IFFEE",
+"logo": "institute-for-future-education-entrepreneurship-and-leadersh.png"
+},
+{
+"name": "Institute of Management Studies - [IMS]",
+"abbr": "IMS",
+"logo": "institute-of-management-studies.png"
+},
+{
+"name": "CPJ Institute of Management and Technology",
+"abbr": "C",
+"logo": "cpj-institute-of-management-and-technology.png"
+},
+{
+"name": "Chanderprabhu Jain College of Higher Studies & School of Law",
+"abbr": "CJ",
+"logo": null
+},
+{
+"name": "Samalkha Group of Institutions - [SGI]",
+"abbr": "SGI",
+"logo": "samalkha-group-of-institutions.png"
+},
+{
+"name": "Master School of Management - [MSM]",
+"abbr": "MSM",
+"logo": "master-school-of-management.png"
+},
+{
+"name": "ISB&M International School of Business and Media",
+"abbr": "IM",
+"logo": null
+},
+{
+"name": "Rms Business School Gurgaon - [RBSG]",
+"abbr": "RBSG",
+"logo": "rms-business-school-gurgaon.png"
+},
+{
+"name": "Dr. Gaur Hari Singhania Institute of Management and Research - [GHS IMR]",
+"abbr": "GHSIM",
+"logo": "dr-gaur-hari-singhania-institute-of-management-and-research.png"
+},
+{
+"name": "Enviroskills Academy - [ESA]",
+"abbr": "ESA",
+"logo": "enviroskills-academy.png"
+},
+{
+"name": "Poddar Business School - [PBS]",
+"abbr": "PBS",
+"logo": "poddar-business-school.png"
+},
+{
+"name": "Jaipuria School Of Business - [JSOB]",
+"abbr": "JSOB",
+"logo": "jaipuria-school-of-business.png"
+},
+{
+"name": "Emversity",
+"abbr": "E",
+"logo": null
+},
+{
+"name": "Saraswati Group of Colleges",
+"abbr": "S",
+"logo": "saraswati-group-of-colleges.png"
+},
+{
+"name": "Ganpat University - [GUNI] Goa",
+"abbr": "GUNI",
+"logo": "ganpat-university-goa.png"
+},
+{
+"name": "St. Wilfreds College Of Management Studies - [SWCOMS]",
+"abbr": "SWCOM",
+"logo": null
+},
+{
+"name": "ICRI - Sandip University",
+"abbr": "IS",
+"logo": "icri-sandip-university.png"
+},
+{
+"name": "Apeejay School of Management",
+"abbr": "A",
+"logo": null
+},
+{
+"name": "Mulshi Institute Of Business Management - [MIOBM]",
+"abbr": "MIOBM",
+"logo": null
+},
+{
+"name": "Arena Animation FC Road Campus",
+"abbr": "AFR",
+"logo": null
+},
+{
+"name": "BM Group of Institutions - [BMGI]",
+"abbr": "BMGI",
+"logo": "bm-group-of-institutions.png"
+},
+{
+"name": "Gulshan Kumar Film & Television Institute of India - [GKFTII]",
+"abbr": "GKFTI",
+"logo": "gulshan-kumar-film-and-television-institute-of-india.png"
+},
+{
+"name": "Amity University Mohali",
+"abbr": "AM",
+"logo": "amity-university-mohali.png"
+},
+{
+"name": "Amity University Hyderabad",
+"abbr": "AH",
+"logo": "amity-university-hyderabad.png"
+},
+{
+"name": "Mind Power University",
+"abbr": "MP",
+"logo": "mind-power-university.png"
+},
+{
+"name": "Vaikunth Mehta National Institute Of Cooperative Management - [VMNIOCM]",
+"abbr": "VMNIO",
+"logo": null
+},
+{
+"name": "NIF Global West Delhi",
+"abbr": "NWD",
+"logo": null
+},
+{
+"name": "IIMT University",
+"abbr": "I",
+"logo": "iimt-university.png"
+},
+{
+"name": "Oriental University - [OU]",
+"abbr": "OU",
+"logo": "oriental-university.png"
+},
+{
+"name": "ISB&M College Of Commerce",
+"abbr": "I",
+"logo": "isb-and-m-college-of-commerce.png"
+},
+{
+"name": "Aditya Institute Of Management Pgdm - [AIOMP]",
+"abbr": "AIOMP",
+"logo": "aditya-institute-of-management-pgdm.png"
+},
+{
+"name": "ITM Skills University Vadodara",
+"abbr": "IV",
+"logo": "itm-skills-university-vadodara.png"
+},
+{
+"name": "ITM Skills University Raipur",
+"abbr": "IR",
+"logo": "itm-skills-university-raipur.png"
+},
+{
+"name": "LNCT University - [LNCTU]",
+"abbr": "LNCTU",
+"logo": "lnct-university.png"
+},
+{
+"name": "Innovative College of Pharmacy",
+"abbr": "I",
+"logo": "innovative-college-of-pharmacy.png"
+},
+{
+"name": "Kadi Sarva Vishwavidyalaya - [KSV]",
+"abbr": "KSV",
+"logo": "kadi-sarva-vishwavidyalaya.png"
+},
+{
+"name": "Stadion Institute of Sports and Management",
+"abbr": "S",
+"logo": null
+},
+{
+"name": "AIMS IBS Business School",
+"abbr": "AI",
+"logo": "aims-ibs-business-school.png"
+},
+{
+"name": "Wingsss College of Aviation Technology - [WCAT]",
+"abbr": "WCAT",
+"logo": "wingsss-college-of-aviation-technology.png"
+},
+{
+"name": "Runax Institute of Hotel Management - [RIHM]",
+"abbr": "RIHM",
+"logo": "runax-institute-of-hotel-management.png"
+},
+{
+"name": "Lotus Business School - [LBS] Punawale",
+"abbr": "LBS",
+"logo": "lotus-business-school-punawale.png"
+},
+{
+"name": "Indian Institute of Fashion Technology - [IIFT]",
+"abbr": "IIFT",
+"logo": "indian-institute-of-fashion-technology.png"
+},
+{
+"name": "Gateway Education",
+"abbr": "G",
+"logo": null
+},
+{
+"name": "Apeejay Institute of Mass Communication",
+"abbr": "A",
+"logo": null
+},
+{
+"name": "I.T.S Dental College Muradnagar - [ITSSOM]",
+"abbr": "ITSSO",
+"logo": null
+},
+{
+"name": "Acharyapuram Agri Business Management School",
+"abbr": "AA",
+"logo": null
+},
+{
+"name": "Sankara Polytechnic College - [SPC]",
+"abbr": "SPC",
+"logo": "sankara-polytechnic-college.png"
+},
+{
+"name": "Apparel Training and Design Centre - [ATDC]",
+"abbr": "ATDC",
+"logo": null
+},
+{
+"name": "ASM Institute of Professional Studies - Extraedge",
+"abbr": "A",
+"logo": "asm-institute-of-professional-studies-extraedge.png"
+},
+{
+"name": "ASM CSIT - Extraedge",
+"abbr": "AC",
+"logo": null
+},
+{
+"name": "Nextgen Technical Campus",
+"abbr": "NT",
+"logo": null
+},
+{
+"name": "Asm's IIBR",
+"abbr": "AI",
+"logo": null
+},
+{
+"name": "DPG Degree College - [DPGDC]",
+"abbr": "DPGDC",
+"logo": "dpg-degree-college.png"
+},
+{
+"name": "Brainware University",
+"abbr": "B",
+"logo": "brainware-university.png"
+},
+{
+"name": "Doon Business School - [DBS]",
+"abbr": "DBS",
+"logo": "doon-business-school.png"
+},
+{
+"name": "Techno India University",
+"abbr": "TI",
+"logo": "techno-india-university.png"
+},
+{
+"name": "Central Institute Of Hotel & Hospitality Management - [CIHM]",
+"abbr": "CIHM",
+"logo": null
+},
+{
+"name": "Sanskar Educational Group",
+"abbr": "S",
+"logo": "sanskar-educational-group.png"
+},
+{
+"name": "AMI Arham Adhyan Management Institute Manjari Pune",
+"abbr": "AAAM",
+"logo": "ami-arham-adhyan-management-institute-manjari-pune.png"
+},
+{
+"name": "Jagannath Rathi Vocational Guidance and Training Institute - [JRVGTI]",
+"abbr": "JRVGT",
+"logo": "jagannath-rathi-vocational-guidance-and-training-institute.png"
+},
+{
+"name": "CT University - [CTU]",
+"abbr": "CTU",
+"logo": "ct-university.png"
+},
+{
+"name": "IMS Unison University - [IUU]",
+"abbr": "IUU",
+"logo": "ims-unison-university.png"
+},
+{
+"name": "Haridwar University",
+"abbr": "H",
+"logo": "haridwar-university.png"
+},
+{
+"name": "RKDF University",
+"abbr": "R",
+"logo": "rkdf-university.png"
+},
+{
+"name": "Bahra University - [BU]",
+"abbr": "BU",
+"logo": null
+},
+{
+"name": "Rayat Bahra Hoshiarpur Campus",
+"abbr": "RBH",
+"logo": "rayat-bahra-hoshiarpur-campus.png"
+},
+{
+"name": "Synetic Business School - [SBS]",
+"abbr": "SBS",
+"logo": "synetic-business-school.png"
+},
+{
+"name": "Lingaya's Vidyapeeth",
+"abbr": "LV",
+"logo": "lingaya-s-vidyapeeth.png"
+},
+{
+"name": "DTC Delhi Technical Campus - [DTC]",
+"abbr": "DTC",
+"logo": "dtc-delhi-technical-campus.png"
+},
+{
+"name": "Jagannath Institute of Management Sciences - [JIMS]",
+"abbr": "JIMS",
+"logo": "jagannath-institute-of-management-sciences.png"
+},
+{
+"name": "Godavari Global University - [GGU]",
+"abbr": "GGU",
+"logo": "godavari-global-university.png"
+},
+{
+"name": "Servo Hospitality School - [SHS]",
+"abbr": "SHS",
+"logo": "servo-hospitality-school.png"
+},
+{
+"name": "Pragati Engineering College",
+"abbr": "P",
+"logo": "pragati-engineering-college.png"
+},
+{
+"name": "Yenepoya University Bangalore - Powered by Emversity",
+"abbr": "YB",
+"logo": "yenepoya-university-bangalore-powered-by-emversity.png"
+},
+{
+"name": "upGrad School of Technology",
+"abbr": "U",
+"logo": "upgrad-school-of-technology.png"
+},
+{
+"name": "Charutar Vidya Mandal University - [CVM University]",
+"abbr": "CVMUN",
+"logo": "charutar-vidya-mandal-university.png"
+},
+{
+"name": "NEIT",
+"abbr": "N",
+"logo": "neit.png"
+},
+{
+"name": "Sardar Bhagwan Singh University - [SBS]",
+"abbr": "SBS",
+"logo": "sardar-bhagwan-singh-university.png"
+},
+{
+"name": "Starex University",
+"abbr": "S",
+"logo": "starex-university.png"
+},
+{
+"name": "Idyllic Institute Of Management",
+"abbr": "I",
+"logo": "idyllic-institute-of-management.png"
+},
+{
+"name": "Indore Institute of Law - [IIL]",
+"abbr": "IIL",
+"logo": "indore-institute-of-law.png"
+},
+{
+"name": "Geeta Institute of Law Panipat",
+"abbr": "GP",
+"logo": null
+},
+{
+"name": "Orlean College of Pharmacy",
+"abbr": "O",
+"logo": "orlean-college-of-pharmacy.png"
+},
+{
+"name": "Times and Trends Academy - [TTA]",
+"abbr": "TTA",
+"logo": null
+},
+{
+"name": "IPS Academy",
+"abbr": "I",
+"logo": "ips-academy.png"
+},
+{
+"name": "NIF Global Nagpur",
+"abbr": "NN",
+"logo": "nif-global-nagpur.png"
+},
+{
+"name": "NIF Global Bhopal",
+"abbr": "NB",
+"logo": "nif-global-bhopal.png"
+},
+{
+"name": "NIF Global Indore",
+"abbr": "NI",
+"logo": "nif-global-indore.png"
+},
+{
+"name": "Avantika University",
+"abbr": "A",
+"logo": "avantika-university.png"
+},
+{
+"name": "Aurora's Business School - [ASBS]",
+"abbr": "ASBS",
+"logo": "aurora-s-business-school.png"
+},
+{
+"name": "Dnyaan Prasad Global University",
+"abbr": "DP",
+"logo": "dnyaan-prasad-global-university.png"
+},
+{
+"name": "Ganga Group of Institutions - [GGI]",
+"abbr": "GGI",
+"logo": "ganga-group-of-institutions.png"
+},
+{
+"name": "MATS University",
+"abbr": "M",
+"logo": "mats-university.png"
+},
+{
+"name": "SAM Global University",
+"abbr": "S",
+"logo": null
+},
+{
+"name": "Ideal Institute of Engineering - [IIE]",
+"abbr": "IIE",
+"logo": "ideal-institute-of-engineering.png"
+},
+{
+"name": "Alliance College of Management and Hotel Management",
+"abbr": "A",
+"logo": null
+},
+{
+"name": "Oriental Group of Institutes - [OGI]",
+"abbr": "OGI",
+"logo": null
+},
+{
+"name": "Global Institute of Technology and Management - [GITM]",
+"abbr": "GITM",
+"logo": "global-institute-of-technology-and-management.png"
+},
+{
+"name": "Asian Academy of Film & Television - [AAFT]",
+"abbr": "AAFT",
+"logo": "asian-academy-of-film-and-television.png"
+},
+{
+"name": "LISAA Schools Of Design",
+"abbr": "L",
+"logo": "lisaa-schools-of-design.png"
+},
+{
+"name": "Radiant Institute of Management & Science - [RIMS]",
+"abbr": "RIMS",
+"logo": "radiant-institute-of-management-and-science.png"
+},
+{
+"name": "Symbiosis University of Applied Sciences - [SUAS]",
+"abbr": "SUAS",
+"logo": "symbiosis-university-of-applied-sciences.png"
+},
+{
+"name": "Apeejay Stya University",
+"abbr": "AS",
+"logo": "apeejay-stya-university.png"
+},
+{
+"name": "Ies's Management College And Research Centre - [ISMCARC]",
+"abbr": "ISMCA",
+"logo": "ies-s-management-college-and-research-centre.png"
+},
+{
+"name": "Institute of Science and Management - [ISMR]",
+"abbr": "ISMR",
+"logo": "institute-of-science-and-management.png"
+},
+{
+"name": "Kanpur Institute of Technology - [KIT]",
+"abbr": "KIT",
+"logo": "kanpur-institute-of-technology.png"
+},
+{
+"name": "Srajan College of Design",
+"abbr": "S",
+"logo": null
+},
+{
+"name": "GL Bajaj Institute of Law",
+"abbr": "GB",
+"logo": "gl-bajaj-institute-of-law.png"
+},
+{
+"name": "National Institute of Management and Technology - [NIMT]",
+"abbr": "NIMT",
+"logo": "national-institute-of-management-and-technology.png"
+},
+{
+"name": "Rabindranath Tagore University - [RNTU]",
+"abbr": "RNTU",
+"logo": "rabindranath-tagore-university.png"
+},
+{
+"name": "SCOPE Global Skills University - [SGSU]",
+"abbr": "SGSU",
+"logo": "scope-global-skills-university.png"
+},
+{
+"name": "NIF Global Vapi",
+"abbr": "NV",
+"logo": "nif-global-vapi.png"
+},
+{
+"name": "NIF Global Ahmedabad",
+"abbr": "NA",
+"logo": "nif-global-ahmedabad.png"
+},
+{
+"name": "NIF Global Gandhinagar",
+"abbr": "NG",
+"logo": "nif-global-gandhinagar.png"
+},
+{
+"name": "Swami Vivekananda Yoga Anusandhana Samsthana - [S-VYASA]",
+"abbr": "SVYAS",
+"logo": "swami-vivekananda-yoga-anusandhana-samsthana.png"
+},
+{
+"name": "Sardar Patel Education Campus - [SPEC]",
+"abbr": "SPEC",
+"logo": "sardar-patel-education-campus.png"
+},
+{
+"name": "Himalayan Institute of Technology - [HIT]",
+"abbr": "HIT",
+"logo": "himalayan-institute-of-technology.png"
+},
+{
+"name": "GL Bajaj Group of Institutions Mathura",
+"abbr": "GBM",
+"logo": "gl-bajaj-group-of-institutions-mathura.png"
+},
+{
+"name": "RV University",
+"abbr": "R",
+"logo": "rv-university.png"
+},
+{
+"name": "Maharana Institute of Technology & Science - [MITS]",
+"abbr": "MITS",
+"logo": "maharana-institute-of-technology-and-science.png"
+},
+{
+"name": "CV Raman University Vaishali",
+"abbr": "CRV",
+"logo": "cv-raman-university-vaishali.png"
+},
+{
+"name": "Aisect University Hazaribagh",
+"abbr": "AH",
+"logo": "aisect-university-hazaribagh.png"
+},
+{
+"name": "CV Raman University Bilaspur",
+"abbr": "CRB",
+"logo": "cv-raman-university-bilaspur.png"
+},
+{
+"name": "CV Raman University Khandwa",
+"abbr": "CRK",
+"logo": "cv-raman-university-khandwa.png"
+},
+{
+"name": "Swami Vivekanand Institute of Engineering & Technology - [SVIET]",
+"abbr": "SVIET",
+"logo": null
+},
+{
+"name": "Entrepreneurship Development Institute Of India - [EDIOI]",
+"abbr": "EDIOI",
+"logo": null
+},
+{
+"name": "IES University",
+"abbr": "I",
+"logo": null
+},
+{
+"name": "Cosmos Creative Academy Wagholi",
+"abbr": "CCW",
+"logo": null
+},
+{
+"name": "Graphic Era University - [GEU]",
+"abbr": "GEU",
+"logo": null
+},
+{
+"name": "International School Of Business Administration - [ISOBA]",
+"abbr": "ISOBA",
+"logo": null
+},
+{
+"name": "T.S.Mishra University",
+"abbr": "M",
+"logo": null
+},
+{
+"name": "Ambalika Institute of Management and Technology - [AIMT]",
+"abbr": "AIMT",
+"logo": null
+},
+{
+"name": "Arham Group of Institutes",
+"abbr": "A",
+"logo": null
+},
+{
+"name": "Durgapur Society of Management Science - [DSMS]",
+"abbr": "DSMS",
+"logo": null
+},
+{
+"name": "S. A. College of Arts & Science - [SACAS]",
+"abbr": "SACAS",
+"logo": null
+},
+{
+"name": "Hindustan Aerospace & Engineering - [HAE]",
+"abbr": "HAE",
+"logo": null
+},
+{
+"name": "RBMI Group of Institutions",
+"abbr": "R",
+"logo": null
+},
+{
+"name": "Sigma University",
+"abbr": "S",
+"logo": null
+},
+{
+"name": "Rajshree Institute of Management & Technology",
+"abbr": "R",
+"logo": null
+},
+{
+"name": "RVS College of Engineering and Technology - [RVSCET]",
+"abbr": "RVSCE",
+"logo": null
+},
+{
+"name": "SEICOM Group of Institutions",
+"abbr": "S",
+"logo": null
+},
+{
+"name": "Vidhyadeep University",
+"abbr": "V",
+"logo": null
+},
+{
+"name": "International Institute of Sports Management - [IISM]",
+"abbr": "IISM",
+"logo": "international-institute-of-sports-management.png"
+},
+{
+"name": "Indrashil University Rajpur",
+"abbr": "IR",
+"logo": "indrashil-university-rajpur.png"
+},
+{
+"name": "Dolphin PG Institute of BioMedical & Natural Sciences",
+"abbr": "DPBN",
+"logo": null
+},
+{
+"name": "Artemisia College of Art and Design - [ACAD]",
+"abbr": "ACAD",
+"logo": null
+},
+{
+"name": "Hi-Tech Animation",
+"abbr": "HT",
+"logo": null
+},
+{
+"name": "Ahmedabad Institute of Business Studies - [AIBS]",
+"abbr": "AIBS",
+"logo": null
+},
+{
+"name": "Educonnect Solutions",
+"abbr": "ES",
+"logo": null
+},
+{
+"name": "Arka Jain University - Powered by Emversity",
+"abbr": "AJ",
+"logo": null
+},
+{
+"name": "Krishna Group of Institutions",
+"abbr": "K",
+"logo": null
+},
+{
+"name": "Goel Group of Institutions",
+"abbr": "G",
+"logo": null
+},
+{
+"name": "DD College",
+"abbr": "D",
+"logo": null
+},
+{
+"name": "Shobhit University",
+"abbr": "S",
+"logo": null
+},
+{
+"name": "Dangayach School of Hotel Management - [DSHM]",
+"abbr": "DSHM",
+"logo": null
+},
+{
+"name": "Swami Keshvanand Institute of Technology Management and Gramothan - [SKIT]",
+"abbr": "SKIT",
+"logo": null
+},
+{
+"name": "Dr. K.N. Modi University - [DKNMU] Newai",
+"abbr": "DKNMU",
+"logo": null
+},
+{
+"name": "Ananta Institute of Hotel Management & Allied Studies - [AIHMAS]",
+"abbr": "AIHMA",
+"logo": null
+},
+{
+"name": "IIS Deemed to be University - [IISU]",
+"abbr": "IISU",
+"logo": null
+},
+{
+"name": "Arya College of Engineering and IT - [ACEIT]",
+"abbr": "ACEIT",
+"logo": "arya-college-of-engineering-and-it.png"
+},
+{
+"name": "Mentric Training & Consulting",
+"abbr": "M",
+"logo": null
+},
+{
+"name": "Rajasthan College of Engineering for Women - [RCEW]",
+"abbr": "RCEW",
+"logo": null
+},
+{
+"name": "International Institute of Fashion Design - [INIFD] Kothrud",
+"abbr": "INIFD",
+"logo": null
+},
+{
+"name": "Skyvision Institute of Skill Development",
+"abbr": "SSD",
+"logo": null
+},
+{
+"name": "Shivajirao Kadam Group of Colleges",
+"abbr": "SK",
+"logo": null
+},
+{
+"name": "Shivalik Institute Of Management Education & Research - [SIOMER]",
+"abbr": "SIOME",
+"logo": null
+},
+{
+"name": "Chanakya Community College - [CCC]",
+"abbr": "CCC",
+"logo": null
+},
+{
+"name": "TransStadia University",
+"abbr": "T",
+"logo": null
+},
+{
+"name": "Sharda University Agra",
+"abbr": "SA",
+"logo": "sharda-university-agra.png"
+},
+{
+"name": "RTC Institute of Technology - [RTCIT]",
+"abbr": "RTCIT",
+"logo": "rtc-institute-of-technology.png"
+},
+{
+"name": "Rungta Group of Institutions Bhilai Campus",
+"abbr": "RB",
+"logo": null
+},
+{
+"name": "Shri Rawatpura Sarkar University - [SRU]",
+"abbr": "SRU",
+"logo": null
+},
+{
+"name": "Shri Davara University",
+"abbr": "SD",
+"logo": null
+},
+{
+"name": "Indian Institute of Printing and Packaging Technology - [IIPT]",
+"abbr": "IIPT",
+"logo": null
+},
+{
+"name": "Maharana Pratap Group of Institutions",
+"abbr": "MP",
+"logo": null
+},
+{
+"name": "Srinivas University",
+"abbr": "S",
+"logo": null
+},
+{
+"name": "Gopalan College of Engineering and Management - [GCEM]",
+"abbr": "GCEM",
+"logo": null
+},
+{
+"name": "The Oxford College of Engineering",
+"abbr": "O",
+"logo": null
+},
+{
+"name": "KNS Institute of Technology - [KNSIT]",
+"abbr": "KNSIT",
+"logo": null
+},
+{
+"name": "One School of Management",
+"abbr": "O",
+"logo": null
+},
+{
+"name": "HKBK College of Engineering - [HKBKCE]",
+"abbr": "HKBKC",
+"logo": "hkbk-college-of-engineering.png"
+},
+{
+"name": "Atria Institute of Technology",
+"abbr": "A",
+"logo": null
+},
+{
+"name": "Chettinad Academy of Research and Education Karur",
+"abbr": "CK",
+"logo": null
+},
+{
+"name": "Chettinad Academy of Research and Education Manamai",
+"abbr": "CM",
+"logo": null
+},
+{
+"name": "Chettinad Academy of Research and Education KGF",
+"abbr": "CK",
+"logo": null
+},
+{
+"name": "Chettinad Academy of Research and Education Kandukathan",
+"abbr": "CK",
+"logo": null
+},
+{
+"name": "Remo International College",
+"abbr": "R",
+"logo": null
+},
+{
+"name": "Sharda University MBA",
+"abbr": "S",
+"logo": "sharda-university-mba.png"
+},
+{
+"name": "International Institute of Fashion Design - [INIFD] Mumbai",
+"abbr": "INIFD",
+"logo": null
+},
+{
+"name": "International Institute of Fashion Design - [INIFD] Borivali",
+"abbr": "INIFD",
+"logo": null
+},
+{
+"name": "Shri Ram Murti Smarak International Business School - [SRMS IBS]",
+"abbr": "SRMSI",
+"logo": null
+},
+{
+"name": "Auro University",
+"abbr": "A",
+"logo": "auro-university.png"
+},
+{
+"name": "Immaculate Education Services",
+"abbr": "IS",
+"logo": null
+},
+{
+"name": "JIS University Kolkata",
+"abbr": "JK",
+"logo": null
+},
+{
+"name": "NMKRV College",
+"abbr": "N",
+"logo": null
+},
+{
+"name": "Gargi Memorial Institute of Technology - [GMIT]",
+"abbr": "GMIT",
+"logo": null
+},
+{
+"name": "UID Bangalore",
+"abbr": "UB",
+"logo": null
+}
+]
